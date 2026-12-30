@@ -27,8 +27,8 @@ public class Personagem {
         p1.forca = 30;
 
         Personagem p4 = new Personagem();
-        p3.nome = "João";
-        p3.vida = 120;
-        p3.forca = 20;
+        p4.nome = "João";
+        p4.vida = 120;
+        p4.forca = 20;
     }
 }
