@@ -7,6 +7,8 @@ public class Jogo {
         Personagem p2 = new Personagem("Aria", 85, 40);
         
         System.out.println(p1.nome + " entrou no jogo com " + p1.vida + " de vida.");
-        System.out.println(p2.nome + " atacou e causou " + p2.atacar() + " de dano!");
+        p2.atacar(p1);
+
+        System.out.print("\nAgora " + p1.nome + " possui " + p1.vida + " de vida");
     }
 }
