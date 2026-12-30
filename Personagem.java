@@ -22,9 +22,9 @@ public class Personagem {
 
         
         Personagem p3 = new Personagem();
-        p1.nome = "Oscar";
-        p1.vida = 100;
-        p1.forca = 30;
+        p3.nome = "Oscar";
+        p3.vida = 100;
+        p3.forca = 30;
 
         Personagem p4 = new Personagem();
         p4.nome = "João";
