@@ -15,7 +15,8 @@ public class Personagem {
         this.forca = forca;
     }
 
-    public int atacar() {
-        return this.forca;
+    public void atacar(Personagem alvo) {
+        alvo.vida -= this.forca;
+        System.out.println(this.nome + " atacou " + alvo.nome + " e tirou " + this.forca + " de vida!");    
     }
 }
