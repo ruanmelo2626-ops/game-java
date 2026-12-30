@@ -1,3 +1,5 @@
+package Jogo;
+
 public class Personagem {
     public String nome;
     public int vida;
