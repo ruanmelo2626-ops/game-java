@@ -20,6 +20,6 @@ public class Personagem {
         System.out.println(this.nome + " atacou " + alvo.nome + " e tirou " + this.forca + " de vida!");    
     }
     public void vida(Personagem alvo){
-        System.out.print("\nAgora " + alvo.nome + " possui " + alvo.vida + " de vida");
+        System.out.println("Agora " + alvo.nome + " possui " + alvo.vida + " de vida");
     }
 }
